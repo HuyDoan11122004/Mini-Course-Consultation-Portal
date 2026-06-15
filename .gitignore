@@ -1,0 +1,14 @@
+# Composer dependencies — người clone tự chạy composer dump-autoload
+/vendor/
+
+# Mail log sinh ra khi chạy — không cần commit
+storage/mail.log
+
+# Editor & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# PHP error log
+*.log

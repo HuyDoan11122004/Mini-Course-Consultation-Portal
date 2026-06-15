@@ -1,0 +1,74 @@
+[
+    {
+        "id": "C0001",
+        "name": "Nguyen Van An",
+        "email": "van.an@gmail.com",
+        "phone": "0901234567",
+        "course": "web-development",
+        "time": "evening",
+        "message": "I have basic HTML/CSS knowledge and want to learn PHP and Laravel.",
+        "status": "confirmed",
+        "created_at": "2026-06-10 09:15:22",
+        "updated_at": "2026-06-11 10:00:00"
+    },
+    {
+        "id": "C0002",
+        "name": "Tran Thi Bich Ngoc",
+        "email": "bich.ngoc@outlook.com",
+        "phone": "+84912345678",
+        "course": "ui-ux-design",
+        "time": "morning",
+        "message": "I am a graphic designer looking to transition into digital product design.",
+        "status": "pending",
+        "created_at": "2026-06-11 10:30:45",
+        "updated_at": "2026-06-11 10:30:45"
+    },
+    {
+        "id": "C0003",
+        "name": "Le Minh Khoa",
+        "email": "minh.khoa@yahoo.com",
+        "phone": "0836789012",
+        "course": "data-science",
+        "time": "afternoon",
+        "message": "Want to learn Python, Pandas and machine learning for my graduation thesis.",
+        "status": "pending",
+        "created_at": "2026-06-12 14:05:33",
+        "updated_at": "2026-06-12 14:05:33"
+    },
+    {
+        "id": "C0004",
+        "name": "Pham Hoang Long",
+        "email": "hoang.long@techcorp.vn",
+        "phone": "0778901234",
+        "course": "cloud-devops",
+        "time": "evening",
+        "message": "Backend developer with 2 years experience. Want to learn AWS and Docker.",
+        "status": "done",
+        "created_at": "2026-06-13 18:20:11",
+        "updated_at": "2026-06-14 09:30:00"
+    },
+    {
+        "id": "C0005",
+        "name": "Vo Thi Kim Oanh",
+        "email": "kim.oanh@student.edu.vn",
+        "phone": "0345678901",
+        "course": "mobile-development",
+        "time": "morning",
+        "message": "Final year IT student. Interested in React Native for cross-platform apps.",
+        "status": "confirmed",
+        "created_at": "2026-06-14 08:45:00",
+        "updated_at": "2026-06-14 11:00:00"
+    },
+    {
+        "id": "C0006",
+        "name": "Dinh Quoc Bao",
+        "email": "quoc.bao@freelancer.io",
+        "phone": "0912078345",
+        "course": "digital-marketing",
+        "time": "afternoon",
+        "message": "Running a small e-commerce store. Need SEO, Google Ads and social media skills.",
+        "status": "pending",
+        "created_at": "2026-06-15 13:10:55",
+        "updated_at": "2026-06-15 13:10:55"
+    }
+]
